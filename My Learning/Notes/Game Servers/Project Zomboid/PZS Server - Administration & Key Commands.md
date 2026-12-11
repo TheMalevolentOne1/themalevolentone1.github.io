@@ -28,5 +28,32 @@ Can either be done in-game through the game client, or manually through any text
 1) Select `servertest` from list of saved server settings.
 2) `Edit Settings`.
 3) Save.
-## Outside Game
+### If Never Run Before
+1) Click `Create New Settings`
+2) Edit settings.
+3) Name these settings `servertest`
+4) Save.
 
+>[info]
+>The server will successfully start with the defined `servertest.ini` and lua files provided. Furthermore these settings can be verified using the *Admin* Command `showoptions` or manually opening the files in the server folder.
+
+---
+# Customising Server Name
+## Windows
+To change the server name to something else than `seervertest`. 
+
+>[!warning] **if anyone has joined the server before**
+> Look for a file inside `C:\Users\Username\Zomboid\Saves`.
+> 
+> Name should be familiar to `123.45.0.12 _ 16261 _ a589371111b0ccerf81acc30e918f8c9` (spaces to make easier to read see).
+> 
+> They should **edit** the folder name.
+
+Inside of the server files you should see three files called:
+- `StartServer32`
+- `StartServer64`
+- `StartServer64_nosteam`
+
+> These were previously discussed in Running the Server - [[PZS Setup]]
+
+Copy the one the server uses 

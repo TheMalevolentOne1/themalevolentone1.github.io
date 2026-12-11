@@ -11,6 +11,18 @@ tags:
 >These notes, are made from [PZ Server Wiki](https://pzwiki.net/wiki/Dedicated_server)
 
 ---
+# In-Game Server
+1. Launch *Project Zomboid*.
+2. Select **Host** from the main menu.
+3. Select **Manage Settings** to configure the server.
+4. Create a new server configuration or edit an existing one.
+5. Configure the server settings [[PZS Configuration Details]]
+6. Select **Start** to launch the server.
+
+>[!warning] Not a Dedicated Server!
+>This server only runs when the host runs the server from in-game, and **does not** continue after being closed.
+
+---
 # Steam - Server Installation
 ## Steam Library
 
