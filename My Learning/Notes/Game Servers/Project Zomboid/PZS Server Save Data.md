@@ -75,4 +75,4 @@ Open the original StartServer file and change the value `-servername SERVERNAME`
 If you already have some server settings that you want to utilise you must use the same name as the file located at `\Zomboid\db`.
 
 ---
-[[PZS Admin Commands]]
+[[PZS All Commands]]

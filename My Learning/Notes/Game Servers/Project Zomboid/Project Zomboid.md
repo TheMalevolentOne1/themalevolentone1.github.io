@@ -10,5 +10,5 @@ tags:
 [[PZS Setup]]
 [[PZS Configuration Details]]
 [[PZS Server Save Data]]
-[[PZS Admin Commands]]
+[[PZS All Commands]]
 [[PZS RCON (Remote Console)]]
