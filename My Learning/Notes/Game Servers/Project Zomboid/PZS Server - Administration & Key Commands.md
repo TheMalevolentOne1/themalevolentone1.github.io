@@ -54,6 +54,7 @@ Inside of the server files you should see three files called:
 - `StartServer64`
 - `StartServer64_nosteam`
 
-> These were previously discussed in Running the Server - [[PZS Setup]]
+> These were previously discussed in:
+> Running the Server - [[PZS Setup]]
 
 Copy the one the server uses 
