@@ -25,13 +25,13 @@ public-subscriber pattern, Typically shown as one publisher and many subscribers
 
 Alternatively RabbiMQ can be configured with a fanout exchange.
 ## What is an Event
-A significant change in state or orrurrence within a system that is capturred and communicated as a discrete message to notify other components.
+A significant change in state or occurrence  within a system that is captured and communicated as a discrete message to notify other components.
 - Represents state change e.g. OrderPlaced, PaymentProcessed, UserLoggedIn
-- Immutable - An aevent is a statement of face - we don't change it
+- Immutable - An event is a statement of face - we don't change it
 - Context - Data describes the change e..g orderID, userDetails, timestamp, etc
 - Asynchronous - generally published to an event bus or broker (e.g. Kafka, RabbitMQ)
 
-Messaging tends to act like a state machine i.e. a change in one-service may need to be know by others. E.g. for example services tend to have a master data store - often called System of Record (SoR) - simple source of truth
+Messaging tends to act like a state machine i.e. a change in one-service may need to be know by others. E.g. for example services tend to have a master data store - often called System of Record (SoR) - simple source of truth.
 
 In a distributed system such as microservices other microservices may need access to SoR data.
 
