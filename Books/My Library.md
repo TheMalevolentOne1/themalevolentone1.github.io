@@ -93,10 +93,6 @@ tags:
 - [[Family Doctor - A totally gripping and pulse-pounding.pdf]]
 - [[PLL Contents]]
 - [[The Opposite of Murder.pdf]]
-## TV Shows
-### HIMYM
-- [[Bro on The Go.pdf]]
-- [[The Playbook.pdf]]
 
 ---
 # Cool Posters!
