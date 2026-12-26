@@ -3,7 +3,7 @@ tags:
   - Go-Learning
   - Week-One
 ---
-[[Ten Projects in Go Projects]]
+[[Go Learning Projects]]
 # Objective
 The focus for week 1 is a Command-Line Interface (CLI) for a **task list** in the **GO** Language.
 # Research

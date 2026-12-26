@@ -30,7 +30,7 @@ tags:
 ### Go
 [[Learning Go Lang]]
 [[Tour of Go Lang]]
-[[Ten Projects in Go Projects]]
+[[Go Learning Projects]]
 ### Python
 [[Tapo Light Python Controller]]
 ### CSS

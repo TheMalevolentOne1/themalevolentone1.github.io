@@ -20,6 +20,9 @@ tags:
 [[Docker, Ollama and Open-WebUI on Windows]]
 [[Buffer Overflows - CompTIA Security+]]
 [[The FCC ID - A Government Database You Didn't Know About]]
+## Go
+[[Unit Testing in GoLang Playlist - Code Connect]]
+
 ## True Crime
 [[Neighbour Realises Police Discovered Her Horrifying Secret - The Case of Susan Lorincz]]
 ## Networking
@@ -29,7 +32,6 @@ tags:
 [[UML Use Case Diagrams]]
 ## React
 [[React JS Explained In 10 Minutes]]
-[[Learn React Hooks - useContext - Simply Explained!]]
 
 ---
 # LinkedIn

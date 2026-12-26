@@ -67,5 +67,4 @@ func main() {
 > >
 
 ---
-
 [[Go Project - Basic Messaging Application]]
