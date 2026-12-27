@@ -1,7 +1,7 @@
 site_name: My Notes Collection
 site_description: A comprehensive collection of personal notes on cyber security, ethical hacking, and related topics
 site_url: https://TheMalevolentOne1.github.io/
-site_author: TheMalevolentOne1
+site_author: TheMalevolentOne1 
 repo_name: TheMalevolentOne1/My-Notes-Collection
 repo_url: https://github.com/TheMalevolentOne1/themalevolentone1.github.io
 edit_uri: edit/main
@@ -99,7 +99,7 @@ nav:
   - 🏠 Home: index
   - 📖 My Library: Books/My Library
   - 🛡️ Notes Contents: My Learning/Notes/Notes/
-  - 🎥 Video Notes Contents: My Learning/Video Notes/Video Notes/
+  - 🎥 Video Notes Contents: My Learning/Notes/Video Notes/Video Notes/
   - 📚 Guide Contents: My Learning/Guides/Guides/
 
 plugins:
