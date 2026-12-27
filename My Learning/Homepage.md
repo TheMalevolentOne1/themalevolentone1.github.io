@@ -2,7 +2,7 @@
   <h1>🧠 Welcome to My <a href="./My Learning/Notes/Notes/">Learning Notes</a></h1>
   <p>My personal hub for study materials and notes — a living collection of what I’m learning, built for me but accessible to anyone.</p>
   <a href="./My Learning/Notes/Notes/" class="md-button">📂 Browse Notes</a>
-  <a href="./My Learning/Video Notes/Video Notes/" class="md-button md-button--primary">🎥 Video Notes</a>
+  <a href="./My Learning/Notes/Video Notes/Video Notes/" class="md-button md-button--primary">🎥 Video Notes</a>
 </div>
 
 >[!NOTE]
