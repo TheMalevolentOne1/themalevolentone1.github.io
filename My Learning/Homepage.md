@@ -9,10 +9,9 @@
 >This is a *Work-In-Progress (WIP)* — expect new content.
 >
 > **Most Recent Notes** (WIP):
->[[Cheat Engine Tutorial Walkthrough]]
->[[HNM - Fractured Clearance]]
->[[Project Zomboid]].
-
+>[[Tour of Go Lang]]
+>[[Unit Testing in GoLang Playlist - Code Connect]]
+>
 ## 🚀 Quick Navigation
 <div class="cards">
   <div class="card">

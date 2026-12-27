@@ -28,8 +28,6 @@ tags:
 [[Re-Learning C++]]
 [[C++ Basic Google Image Grabber]]
 ### Go
-[[Learning Go Lang]]
-[[Tour of Go Lang]]
 [[Go Learning Projects]]
 ### Python
 [[Tapo Light Python Controller]]

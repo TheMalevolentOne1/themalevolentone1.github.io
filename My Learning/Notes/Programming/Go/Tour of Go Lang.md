@@ -32,7 +32,7 @@ The service receives the go program, compiles, links, and runs the program insid
 - Limits to execution time, CPU and memory usage as well as programs being unable to access external network hosts.
 - Time begins at `2009-11-10 23:00:00 UTC`. This makes it easier to cache programs by giving them a deterministic output. 
 
-[CurrentTime.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/2%20-%20Current%20Time.go)
+[CurrentTime.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/2%20-%20Current%20Time.go)
 ```go
 package main
 
@@ -69,7 +69,7 @@ Every program in Go is made of packages, which start running in the package `mai
 
 By convention, the *package name* is the same as the **last element** of the import path. For instance, the "math/rand" package comprises files that begin with `package rand`.
 
-[RandomNumber.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/3%20-%20Random%20Number.go)
+[RandomNumber.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/3%20-%20Random%20Number.go)
 ```go
 package main
 
@@ -100,7 +100,7 @@ import (
 > >`import "fmt"`
 > >`import "math"`
 
-[SquareNumber.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/4%20-%20Squared%20Number.go)
+[SquareNumber.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/4%20-%20Squared%20Number.go)
 ```go
 package main
 
@@ -136,7 +136,7 @@ In Go, a name (variable, function, etc) is **exported** (public) if it begins wi
 ### Functions
 Go Functions can take **zero** or **more arguments**.
 
-[AddFunction.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/5%20-%20Add%20Function.go)
+[AddFunction.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/5%20-%20Add%20Function.go)
 ```go
 package main
 
@@ -157,7 +157,7 @@ func main() {
 
 When *two* or *more* named function parameters share a type, the type can be omitted from all but the last.
 
-[MultipleParametersShorthand.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/6%20-%20Multiple%20Parameters%20Shorthand.go)
+[MultipleParametersShorthand.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/6%20-%20Multiple%20Parameters%20Shorthand.go)
 ```go
 package main
 
@@ -175,7 +175,7 @@ func main() {
 ### Multiple Results
 A function can return *any number* of results.
 
-[MultipleReturnResults.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/7%20-%20Multiple%20Returns.go)
+[MultipleReturnResults.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/7%20-%20Multiple%20Returns.go)
 ```go
 package main
 
@@ -198,7 +198,7 @@ Go Return Values can be named and if named are treated as variables and defined 
 
 A `return` statement without the *Argument Returns* is referred to as a *naked* return without any specified arguments.
 
-[NamedReturnValues.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/8%20-%20Named%20Return%20Values.go)
+[NamedReturnValues.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/8%20-%20Named%20Return%20Values.go)
 ```go
 package main
 
@@ -218,7 +218,7 @@ func main() {
 ### Variables
 The `var` statement declares a *list of variables*, and the type is last.
 
-[Variables.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/9%20-%20Variables.go)
+[Variables.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/9%20-%20Variables.go)
 ```go
 package main
 
@@ -234,7 +234,7 @@ func main() {
 #### Vars With Initialisers
 Variable declaration can include an initialiser (`= 10` infers integer, `= "Hello"` infers string). Where an initialiser is present, the type can be omitted as the variable will take the type from the initialiser.
 
-[VariablesWithInitialisers.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/10%20-%20Variables%20with%20Initializers.go)
+[VariablesWithInitialisers.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/10%20-%20Variables%20with%20Initializers.go)
 ```go
 package main
 
@@ -252,7 +252,7 @@ func main() {
 ### Short Variable Declarations
 At **function-level** the variable short assignment `:=` can be used for variable declaration with an implicit type. Outside of functions every statement must begin with a *keyword* (var, func, etc) and so `:=` is unavailable.
 
-[Short Variable Declaration.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/11%20-%20Short%20Variable%20Declaration.go)
+[Short Variable Declaration.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/11%20-%20Short%20Variable%20Declaration.go)
 ```go
 package main
 
@@ -282,7 +282,7 @@ While `int` may have the same allocated size as an `int32` or `int64`, it is not
 
 It is recommended, best practice to use `int` *only* when there is a specific reason to use a sized or unsigned integer (for example, an in-game bank balance that doesn't need to go into negatives). In addition, like `import` statements variables can be wrapped in parenthesis' in order to create multiple in one statement.
 
-[Basic Types.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/12%20-%20Basic%20Types.go)
+[Basic Types.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/12%20-%20Basic%20Types.go)
 ```go
 package main
 
@@ -312,7 +312,7 @@ Variables declared without an explicit value are given a **zero value** by defau
 - false for *Boolean* type
 - "" for empty strings
 
-[ZeroValues.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/13%20-%20Zero%20Values.go)
+[ZeroValues.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/13%20-%20Zero%20Values.go)
 ```go
 package main
 
@@ -338,7 +338,7 @@ func main() {
 ### Type Conversions
 In Go, the expression `T(v)` converts the Value **v** of the variable to its type **T**.
 
-[TypeConversions.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/14%20-%20Type%20Conversions.go)
+[TypeConversions.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/14%20-%20Type%20Conversions.go)
 ```go
 package TypeConversions
 
@@ -382,7 +382,7 @@ j := i // j is an int
 
 However, when the right-hand side contains an *untyped numeric constant* (e.g. any number (`1`), decimal (`1.2`), or complex (`12i`)) the new variable may be an `int`, `float64`, or a `complex128` type depending on the precision of the constant value assigned.
 
-[TypeInference.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/15%20-%20Type%20Inference.go)
+[TypeInference.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/15%20-%20Type%20Inference.go)
 ```go
 package main
 
@@ -405,7 +405,7 @@ Constants are variables that cannot be changed. It can be a character, string, b
 >- `var` creates the variable at **Run-Time** which allocates memory in RAM and can be referenced with a memory pointer.
 >- `const` creates the constant at **Compile-Time** and do not have memory addresses for a pointer.
 
-[Constants.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/16%20-%20Constants.go)
+[Constants.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/16%20-%20Constants.go)
 ```go
 package main
 
@@ -446,7 +446,7 @@ Numeric constants are *high-precision* values. Instead of being *Integers* are *
 > (start with 0001 right shift one place becomes 0000 as the 1 falls off.)
 >```
 
-[NumericConstants.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/17%20-%20Numeric%20Constants.go)
+[NumericConstants.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/17%20-%20Numeric%20Constants.go)
 ```go
 package main
 
@@ -470,9 +470,11 @@ func main() {
 
 >[!warning] Note about Comments
 >Go does not like comments at the end of files as it gives an EOF error.
-## Flow Control Statements
+
+---
+# Flow Control Statements
 ### For
-[Go For Statement - All.go](https://github.com/TheMalevolentOne1/Go-Lang-Learning-Tour/blob/main/18%20-%20For%20Loop.go)
+[Go For Statement - All.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/18%20-%20For%20Loop.go)
 Go uses one loop construct. The basic `for` loop is comprised of three components separated by semicolons:
 - The **initial statement** is executed *before the first* iteration. (e.g. for `i := 0`)
 - The **condition expression** is evaluated *before every* iteration. (e.g. for *init*; `i < 10`)
@@ -549,6 +551,7 @@ func main() {
 ### If Statement
 The Go *If Statement* is like the for statement. The condition does not need to be wrapped around parentheses `()` but braces `{}` are required.
 
+[If Statement.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/19%20-%20If%20Statement.go)
 ```go
 package main
 
@@ -557,8 +560,8 @@ import (
 	"math"
 )
 
-func isEven(n int) {
-	if x % 2 == 0 {
+func isEven(n int) bool {
+	if n % 2 == 0 {
 		return true
 	} else {
 		return false
@@ -579,6 +582,7 @@ Like the *for statement* Go's if statement can start with a *short statement to 
 >[!note]
 Variables declared **inside** a *short if statement* are available inside any of the `else` blocks as well.
 
+[If Shorthand Statement.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/20%20-%20If%20Shorthand%20Statement.go)
 ```go
 package main
 
@@ -640,6 +644,7 @@ implement func that loops 10 times against equation to and print z each time to 
 My mistake was thinking it was asking for a recursive algorithm. 
 ```
 
+[NewtonRaphsonMethod.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/21%20-%20Newton%20Raphson%20Method%20Challenge.go)
 ```go
 package main
 
@@ -714,15 +719,113 @@ x = 64
 ```
 
 >[!note]
->The exercise was not as bad as I initially expected and is actually rather fun to use once finished to see how the results.
+>The exercise was not as bad as I initially expected and is actually rather fun to use once finished to see how the results actually worked out when it clicked.
 
 ---
+# Flow Control Statements Continued
+## Switch
+A `switch` statement is a shorter way of writing a sequence of *if - else* statements. It runs the first case which has a **value equal** to it's **condition**.
+
+Go is much like C, C++, Java, JavaScript, and PHP except, that Go only runs the selected case, and does not fall through to the below cases if breaks are not in place. The break that is required in those cases is automatically applied in Go.
+
+>[!important] Importance Difference
+>Go's switch statements **DO NOT** need to be constants and values involved **DO NOT** need to be integers.
+
+[Switch Statement.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/22%20-%20Switch%20Statement.go)
+```go
+package main
+
+import "fmt"
+
+func main() {
+	a := 10
+	b := 20
+	
+	switch(a) {
+	case(a < b):
+		fmt.Println("A is smaller than B")
+	case(b < a):
+		fmt.Println("A is larger than B")
+	default:
+		fmt.Println("A must equal B")
+	}
+}
+```
+### Switch Evaluation Order
+Switch cases evaluate cases from top to bottom, stopping when a case succeeds. 
+
+[SwitchEvaluationOrder.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/23%20-%20Switch%20Evaluation%20Order%20Statement.go)
+```go
+package main
+
+import (
+	"fmt"
+	"time"
+)
+
+func main() {
+	fmt.Println("When's Saturday")
+	today := time.Now().Weekday()
+	
+	switch time.Saturday {
+	case today + 0: // First Case Evaluated
+		fmt.Println("Today.")
+	case today + 1: // Second Case Evalauted
+		fmt.Println("Tomorrow.")
+	case today + 2: // Third Case Evaluate
+		fmt.Println("Two Days Away.")
+	case today + 3: // Fourth Case Evaluate
+		fmt.Println("Far Away.")
+	default: // If all other Cases Fail.
+		fmt.Println("Too Far Away...")
+	}
+}
+```
+### Switch with No Condition
+Switch statements in Go that do not have a condition are the same as `switch true {}`. Switch cases tend to be cleaner than *if-else* chains.
+
+[SwitchWithNoCondition](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/24%20-%20Switch%20with%20No%20Condition.go)
+```go
+package main
+
+import (
+	"fmt"
+	"time"
+)
+
+func main() {
+	t := time.Now()
+	switch {
+	case t.Hour() < 12:
+		fmt.Println("Good morning!")
+	case t.Hour() < 17:
+		fmt.Println("Good afternoon.")
+	default:
+		fmt.Println("Good evening.")
+	}
+}
+```
+## Defer
+A **Defer Statement** executes on the return of the function it was scoped inside of on return.
+
+>[!quote] Defer Statement - Go Tour Definition
+>The deferred call's arguments are evaluated immediately, but the function call is not executed until the surrounding function returns.
+
+[Defer Statement.go](https://github.com/TheMalevolentOne1/Learning-Go-Projects/blob/main/Go%20Tour/25%20-%20Defer.go)
+```go
+package main
+
+import "fmt"
+
+func main() {
+	defer fmt.Println("World!")
+	fmt.Println("Hello")
+}
+```
+### Stacking Defers
+
 
 Tomorrows stuff:
-switch
-switch evaluation order
-switch switch with no condition
-Defer
 stacking defers
 
 day after
