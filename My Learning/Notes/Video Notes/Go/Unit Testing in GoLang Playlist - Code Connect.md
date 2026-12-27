@@ -77,7 +77,7 @@ The purpose of mocks is to ensure that the code is **isolated** while being test
 ## Stubs
 A stub controls the **output of dependencies** through *pre-defined responses to method calls*. However, there is *no* **verification logic**, as stubs don't assert any expectations in regards to how the code uses the dependency.
 
-> [!note] [Uber Example](https://github.com/TheMalevolentOne1/Learning-Go-Projects/tree/main/Go%20Unit%20Testing%20Projects/1\)%20Uber%20Example/src)
+> [!note] [Uber Example](https://github.com/TheMalevolentOne1/Learning-Go-Projects/tree/main/Go%20Unit%20Testing%20Projects/1%29%20Uber%20Example)
 >  A stub can simulate Uber's API by returning a fixed response (e.g., `"okay, car on way"`) without checking request arguments, call counts, or real backend state. 
 > 
 > ```mermaid
@@ -102,7 +102,7 @@ flowchart LR
 ```
 
 #### Focusing on a Single Unit Test i.e. The Database Stub
-[Example Below in Go Code](https://github.com/TheMalevolentOne1/Learning-Go-Projects/tree/ffea45e8e5263d8e64433877a1a2e3565cb2ce59/Go%20Unit%20Testing%20Projects/2%29%20Database%20Handler%20Stub%20Example/src)
+[Example Below in Go Code](https://github.com/TheMalevolentOne1/Learning-Go-Projects/tree/ffea45e8e5263d8e64433877a1a2e3565cb2ce59/Go%20Unit%20Testing%20Projects/2%29%20Database%20Handler%20Stub%20Example/)
 
 ```mermaid
 flowchart LR
