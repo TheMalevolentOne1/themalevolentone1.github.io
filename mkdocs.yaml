@@ -98,9 +98,9 @@ theme:
 nav:
   - 🏠 Home: index
   - 📖 My Library: Books/My Library
-  - 🛡️ Notes Contents: My Learning/Notes/Notes/
-  - 🎥 Video Notes Contents: My Learning/Notes/Video Notes/Video Notes/
-  - 📚 Guide Contents: My Learning/Guides/Guides/
+  - 🛡️ Notes: My Learning/Notes/Notes/
+  - 🎥 Video Notes: My Learning/Notes/Video Notes/Video Notes/
+  - 📚 Guides: My Learning/Guides/Guides/
 
 plugins:
   - callouts

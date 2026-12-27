@@ -67,38 +67,29 @@ It is not a Unit Test if any of the following conditions are *true*:
 
 ```mermaid
 flowchart LR
-	A["Hello, How're you?"] -- Calls Stub Method --> B["Here's the response!"] -- Res: (Hello, How're you?) --> T["Test: Did both the initial Message Equal the Response answer."]
+    T["Test"] -- "calls Greet()" --> C["Code under test"]
+    C -- "asks for greeting" --> S["Stub"]
+    S -- "canned: 'Hello'" --> C
+    C -- "result" --> A["Assert result is 'Hello, Sam'"]
 ```
 
-- Fakes - Realistic replication of the dependency with limited capabilities.
-- Mocks - Verifies interactions with a dependency.
+- Mocks - Configured simulations of a dependency to verify interactions whether as arguments, parameters, call counts, or call order (if multiple sent), etc and provides canned responses to a limited capability.
 
-The purpose of mocks is to ensure that the code is **isolated** while being tested so nothing can interfere with the results for example from an external dependence's error.
-## Stubs
-A stub controls the **output of dependencies** through *pre-defined responses to method calls*. However, there is *no* **verification logic**, as stubs don't assert any expectations in regards to how the code uses the dependency.
-
-> [!note] [Uber Example](https://github.com/TheMalevolentOne1/Learning-Go-Projects/tree/main/Go%20Unit%20Testing%20Projects/1%29%20Uber%20Example)
->  A stub can simulate Uber's API by returning a fixed response (e.g., `"okay, car on way"`) without checking request arguments, call counts, or real backend state. 
-> 
-> ```mermaid
-> flowchart LR
->     A["Client"] -- "1. Requests Ride" --> B["API Stub"]
->     B -. "2. Canned Response<br/><sub>No call or parameter validation.</sub>" .-> A
-> ```
-> 
-> >[!important] The Reason
-> >The purpose of the Stub is **not** to replicate the whole implementation of a dependency but is to act in place of it. This serves to isolate the code calling the dependencies logic so it can be verified, and not be interfered with by responses from the actual dependencies.
-
-#### In Production Example
 ```mermaid
 flowchart LR
-    A["Ordering Service<br/>(Publisher)"] -- "1. Publish OrderCreated" --> B[["Rabbit Message Broker"]]
-    B -- "2. Publisher confirm (ACK)" --> A
-    B -- "3. Deliver event" --> C["Database Handler<br/>(Subscriber)"]
-    C -- "4. Write order" --> D[("Database")]
-    D -- "5. Return record / status" --> C
-    C -- "6. ACK" --> B
+    T["Test"] -- "OpenDoor(TestDoor)" --> C["Controller"]
+    C -- "Open(TestDoor)" --> M["MockDoorService"]
+    M --> V["Verify Open was called once with TestDoor"]
+```
 
+- Fakes - A working but simplified implementation of a dependency, which takes shortcuts that make it unsuitable for production (e.g. an in-memory database).
+
+```mermaid
+flowchart LR
+    T["Test"] -- "register 'Sam' twice" --> C["Caller"]
+    C -- "save / find" --> F["FakeUserAccounts"]
+    F <--> M[("In-memory map")]
+    C -- "result" --> A["Assert: second attempt is rejected"]
 ```
 
 #### Focusing on a Single Unit Test i.e. The Database Stub
@@ -119,7 +110,7 @@ Mocks provide more control and flexibility than stubs, as it *controls the outpu
 
 ```mermaid
 flowchart LR
-	B[Controller Mock]
+	B[Controller]
 	
 	B -- open() call --> C
 	B -- closed() call --> C
@@ -133,12 +124,14 @@ flowchart LR
 	
 ```
 
->[!important] In this circumstance `Door Controller` is being tested and `Door` and `Window` are mocks simulating that behaviour when called.
+>[!important] In this circumstance `Controller` is the *SUT* (*System Under Test*) and `Door` and `Window` are the **mocks** simulating the behaviour of their intended objects, to allow interactions to be verified.
 ## Fakes
 Fakes provide a more accurate simulation of the dependency despite having limited capabilities. For example:
 - A fake web service.
 - A fake mail server.
 - A fake file transfer.
+
+[Fakes Accounts Login](https://github.com/TheMalevolentOne1/Learning-Go-Projects/tree/main/Go%20Unit%20Testing%20Projects/4%29%20Fake%20Account%20Password%20Example)
 
 ```mermaid
 flowchart LR
@@ -149,19 +142,16 @@ flowchart LR
 	C -. value: hashed password .-> B
 ```
 
-[Fakes Accounts and Login with Tests Code Example](https://github.com/TheMalevolentOne1/Learning-Go-Projects/tree/main/Go%20Unit%20Testing%20Projects/4%29%20Fake%20Account%20Password%20Example)
-
 ## [Testing Package in GoLang](https://www.youtube.com/watch?v=eWzV8zsVOI4&list=PLUPX0GqOeHZislC83aKWgZ4T6HF26kKHh&index=3&pp=iAQBmAkA)
-
+The [`Testing`]() Package in Go is a framework for writing and executing tests. There are three types of testing types:
+- `testing.T` - Report test failures and manage Test Execution.
+  - Error, Errorf, Fatal, Fatalf, Log, Logf, Helper, Parallel, Skip, Cleanup, etc 
+- `testing.B` - Writing and running Benchmark Tests.
+- `testing.F` - [Fuzz](https://en.wikipedia.org/wiki/Fuzzing) Testing.
 
 ## [`testing.T`, Functions, Table-Driven Testing](https://www.youtube.com/watch?v=DEU_R__wv24&list=PLUPX0GqOeHZislC83aKWgZ4T6HF26kKHh&index=4&t=1779s&pp=iAQBmAkA)
-## [Mocking an External Dependency using GoMock](https://www.youtube.com/watch?v=IwrTDgvkRaU&list=PLUPX0GqOeHZislC83aKWgZ4T6HF26kKHh&index=6&pp=iAQBmAkA)
 
-
----
-# Practical Demonstrations
 ## [Making a Mock in GoLang Example]()
 
----
-# Exercises
+## [Mocking an External Dependency using GoMock](https://www.youtube.com/watch?v=IwrTDgvkRaU&list=PLUPX0GqOeHZislC83aKWgZ4T6HF26kKHh&index=6&pp=iAQBmAkA)
 

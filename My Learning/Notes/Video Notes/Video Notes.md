@@ -22,7 +22,6 @@ tags:
 [[The FCC ID - A Government Database You Didn't Know About]]
 ## Go
 [[Unit Testing in GoLang Playlist - Code Connect]]
-
 ## True Crime
 [[Neighbour Realises Police Discovered Her Horrifying Secret - The Case of Susan Lorincz]]
 ## Networking

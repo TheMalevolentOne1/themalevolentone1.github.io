@@ -29,8 +29,6 @@ tags:
 [[C++ Basic Google Image Grabber]]
 ### Go
 [[Go Learning Projects]]
-### Python
-[[Tapo Light Python Controller]]
 ### CSS
 [[CSS Diner Walkthrough]]
 ### Online Platforms

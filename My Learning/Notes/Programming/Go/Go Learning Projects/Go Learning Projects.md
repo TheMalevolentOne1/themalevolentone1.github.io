@@ -9,6 +9,7 @@ tags:
 ---
 # Learning
 [[Tour of Go Lang]]
+[[Unit Testing in GoLang Playlist - Code Connect]]
 # Projects
 [[Go - Project 1 - CLI Tasklist]]
 [[Go Project - Basic Messaging Application]]

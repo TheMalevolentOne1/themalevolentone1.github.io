@@ -13,7 +13,7 @@ tags:
 >
 >Obsidian [Snippets](https://obsidian.md/help/snippets) are supported.
 
->[!info] Interestingly
+>[!info] Interesting
 >Obsidian also has its own [CLI](https://obsidian.md/help/cli).
 # Step 2 
 Go to `Elements` -> Click `element-picker` (2) -> Select `Element` (3) -> Select `CSS Property` (e.g. color) -> Make note of type and class e.g. `div.classout-content`.
