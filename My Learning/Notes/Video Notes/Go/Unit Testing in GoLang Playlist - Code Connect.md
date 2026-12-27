@@ -92,7 +92,8 @@ flowchart LR
     C -- "result" --> A["Assert: second attempt is rejected"]
 ```
 
-#### Focusing on a Single Unit Test i.e. The Database Stub
+## Stubs
+
 [Example Below in Go Code](https://github.com/TheMalevolentOne1/Learning-Go-Projects/tree/ffea45e8e5263d8e64433877a1a2e3565cb2ce59/Go%20Unit%20Testing%20Projects/2%29%20Database%20Handler%20Stub%20Example/)
 
 ```mermaid
