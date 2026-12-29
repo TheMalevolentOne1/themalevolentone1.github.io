@@ -55,8 +55,8 @@ tags:
 - [[Introduction to Computer Organization - An Under-the-Hood Look at Hardware and x86-64 Assembly.pdf]]
 ## Web Development
 - [[The Complete Developer - Master the Full Stack.pdf]]
-
----# Non-Fiction
+--- 
+# Non-Fiction
 ## Mathematics
 - [[No Bullshit Guide to Linear Algebra.pdf]]
 - [[No Bullshit Guide to Maths and Physics.pdf]]
@@ -75,7 +75,8 @@ tags:
 ## True Crime
 - [[Killer Clown - The John Wayne Gacy Murders.pdf]]
 
----# Fiction
+---
+# Fiction
 ## Art Books
 - [[OMORI Walkthrough]]
 - [[Omori Artbook]]
