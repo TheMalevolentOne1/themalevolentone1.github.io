@@ -46,8 +46,7 @@ tags:
 - [[WINGS - Learning Multimodal LLMs without Text-only Forgetting.pdf]]
 - [[NIPS-2017-attention-is-all-you-need-Paper.pdf]]
 - [[The Crescendo Multi-Turn LLM Jailbreak Attack.pdf]]
-- [[Detecting video-game injectors exchanged in game cheating communities.pdf]]
-- [[The Widening Gap - The Benefits and Harms of Generative AI for Novice Programmers.pdf]]
+- [[Detecting video-game injectors exchanged in game cheating communities.pdf]]- [[The Widening Gap - The Benefits and Harms of Generative AI for Novice Programmers.pdf]]
 - [[Scaffolding Metacognition with GenAI - Exploring Design - Opportunities to Support Task Management for University Students with ADHD.pdf]]
 
 ## Systems Programming
@@ -57,8 +56,7 @@ tags:
 ## Web Development
 - [[The Complete Developer - Master the Full Stack.pdf]]
 
----
-# Non-Fiction
+---# Non-Fiction
 ## Mathematics
 - [[No Bullshit Guide to Linear Algebra.pdf]]
 - [[No Bullshit Guide to Maths and Physics.pdf]]
@@ -77,11 +75,12 @@ tags:
 ## True Crime
 - [[Killer Clown - The John Wayne Gacy Murders.pdf]]
 
----
-# Fiction
+---# Fiction
 ## Art Books
 - [[OMORI Walkthrough]]
 - [[Omori Artbook]]
+## Dystopian
+- [[The Hunger Games Contents]]
 ## Fairytale Retellings
 - [[EAH]]
 ## Sci-Fi
@@ -94,8 +93,7 @@ tags:
 - [[PLL Contents]]
 - [[The Opposite of Murder.pdf]]
 
----
-# Cool Posters!
+---# Cool Posters!
 - [[12 Kurzgesagt Posters.pdf]]
 - [[Kurzgesagt - In a Nutshell Black hole Choose your own Adventure Poster.pdf]]
 - [[Kurzgesagt - In a Nutshell Human body Systems Poster.pdf]]
